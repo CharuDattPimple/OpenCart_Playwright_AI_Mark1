@@ -7,7 +7,7 @@ import { getRequiredUrl } from '../../utils/environment';
 
 const excelPath = path.resolve(
     process.cwd(),
-    'testdata/opencart_appdata.xlsx'
+    'testdata/ui/opencart_appdata.xlsx'
 );
 
 const products = DataProvider.readExcelBySheet(excelPath, 'Add Update Remove');
